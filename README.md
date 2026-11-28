@@ -9,28 +9,29 @@ The selected paper dataset contains **132 runs and 528 tracked journeys**, cover
 ## Repository structure
 
 ```text
-app/                         Streamlit dashboard
-traffic_study/               Simulation, demand, controllers and dataset logic
-scripts/                     Preparation, export, validation and resume utilities
-tests/                       Controller and experiment-integrity checks
-analysis/
-  cong_hoa_analysis.ipynb     Executed analysis notebook
-  outputs/cong_hoa_132_runs/  Tables, figures and analysis provenance
-docs/                        Method assumptions, evidence and usage guides
-output/defense/              Presentation and English speaking/Q&A guide
-tan_binh_2026/
-  tan_binh.net.xml.gz        Current manually revised network
-  tan_binh.sumocfg           Network-view configuration
-  source/                   OSM extract and original SUMO Wizard network
-  signals/                  Survey records and signal mappings
-  dataset_cong_hoa/
-    checkpoints/132_runs/   Frozen CSV tables, plan and audit
-    inputs/d0.5_s100/        One complete frozen input scenario
-    runs/                   Result JSON for the 132 recorded runs
-run_fixed_time.py            Fixed-time command-line entry point
-compare_pressure.py          Controller comparison entry point
-batch_experiments.py         Multi-demand/seed experiment entry point
-requirements*.txt            Simulation, dashboard and analysis dependencies
+.
+├── app/                         Streamlit dashboard
+├── traffic_study/               Simulation, demand, controllers and dataset logic
+├── scripts/                     Preparation, export, validation and resume utilities
+├── tests/                       Controller and experiment-integrity checks
+├── analysis/
+│   ├── cong_hoa_analysis.ipynb     Executed analysis notebook
+│   └── outputs/cong_hoa_132_runs/  Tables, figures and analysis provenance
+├── docs/                        Method assumptions, evidence and usage guides
+├── output/defense/              Presentation and English speaking/Q&A guide
+├── tan_binh_2026/
+│   ├── tan_binh.net.xml.gz        Current manually revised network
+│   ├── tan_binh.sumocfg           Network-view configuration
+│   ├── source/                   OSM extract and original SUMO Wizard network
+│   ├── signals/                  Survey records and signal mappings
+│   └── dataset_cong_hoa/
+│       ├── checkpoints/132_runs/   Frozen CSV tables, plan and audit
+│       ├── inputs/d0.5_s100/        One complete frozen input scenario
+│       └── runs/                   Result JSON for the 132 recorded runs
+├── run_fixed_time.py            Fixed-time command-line entry point
+├── compare_pressure.py          Controller comparison entry point
+├── batch_experiments.py         Multi-demand/seed experiment entry point
+└── requirements*.txt            Simulation, dashboard and analysis dependencies
 ```
 
 Run commands from the repository root. Python 3.13 was used for the recorded experiment. SUMO packages are pinned to version 1.28.0.
